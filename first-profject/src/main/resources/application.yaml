@@ -3,5 +3,6 @@ spring:
     name: first-profject
 
   ai:
-    openai:
-      api-key: ${OPENAI_API_KEY}
+    mistralai:
+      api-key: ${MISTRAL_API_KEY}
+      model: magistral-small-2509
